@@ -20,3 +20,9 @@ http://www.ilo.org/dhaka/Whatwedo/Projects/WCMS_240343/lang--en/index.htm
 
 http://newagebd.net/192796/survey-reveals-female-workers-in-rmg-sector-65-per-cent/
 
+for finding longitude and latitude 
+
+http://www.mapcoordinates.net/en
+
+
+
